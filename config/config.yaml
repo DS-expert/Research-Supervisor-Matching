@@ -2,4 +2,5 @@
 
 paths:
   data_dir: "data/"
+  data_file: "data/work_data.json"
 ...
