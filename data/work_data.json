@@ -1,0 +1,1586 @@
+[
+  {
+    "id": "https://openalex.org/W4301663117",
+    "title": "Representation and Reality",
+    "year": 1988,
+    "doi": "https://doi.org/10.7551/mitpress/5891.001.0001",
+    "cited_by_count": 1610,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5113463563",
+        "name": "Hilary Putnam",
+        "institutions": []
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C2776359362",
+        "name": "Representation (politics)",
+        "score": 0.6851540207862854
+      },
+      {
+        "id": "https://openalex.org/C41008148",
+        "name": "Computer science",
+        "score": 0.4399252235889435
+      },
+      {
+        "id": "https://openalex.org/C153715457",
+        "name": "Augmented reality",
+        "score": 0.41173556447029114
+      },
+      {
+        "id": "https://openalex.org/C121684516",
+        "name": "Computer graphics (images)",
+        "score": 0.34385234117507935
+      },
+      {
+        "id": "https://openalex.org/C142362112",
+        "name": "Art",
+        "score": 0.3216632902622223
+      },
+      {
+        "id": "https://openalex.org/C107457646",
+        "name": "Human–computer interaction",
+        "score": 0.2926732897758484
+      },
+      {
+        "id": "https://openalex.org/C17744445",
+        "name": "Political science",
+        "score": 0.15161308646202087
+      },
+      {
+        "id": "https://openalex.org/C199539241",
+        "name": "Law",
+        "score": 0.0
+      }
+    ],
+    "type": "book",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W64263007",
+    "title": "Re-thinking the diversity of knowledge : cognitive polyphasia, belief and representation",
+    "year": 2002,
+    "doi": null,
+    "cited_by_count": 131,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5028343419",
+        "name": "Sandra Jovchelovitch",
+        "institutions": []
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C111472728",
+        "name": "Epistemology",
+        "score": 0.7369846105575562
+      },
+      {
+        "id": "https://openalex.org/C98184364",
+        "name": "Argument (complex analysis)",
+        "score": 0.5659452080726624
+      },
+      {
+        "id": "https://openalex.org/C2776359362",
+        "name": "Representation (politics)",
+        "score": 0.5222659707069397
+      },
+      {
+        "id": "https://openalex.org/C14156362",
+        "name": "Descriptive knowledge",
+        "score": 0.5049670338630676
+      },
+      {
+        "id": "https://openalex.org/C2781316041",
+        "name": "Diversity (politics)",
+        "score": 0.4628519117832184
+      },
+      {
+        "id": "https://openalex.org/C2780791683",
+        "name": "Action (physics)",
+        "score": 0.4563170373439789
+      },
+      {
+        "id": "https://openalex.org/C75795011",
+        "name": "Typology",
+        "score": 0.4518602788448334
+      },
+      {
+        "id": "https://openalex.org/C186528591",
+        "name": "Body of knowledge",
+        "score": 0.4408568739891052
+      }
+    ],
+    "type": "article",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W4291376647",
+    "title": "Belief, Truth and Knowledge",
+    "year": 1973,
+    "doi": "https://doi.org/10.1017/cbo9780511570827",
+    "cited_by_count": 1247,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5041645113",
+        "name": "D. M. Armstrong",
+        "institutions": []
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C111472728",
+        "name": "Epistemology",
+        "score": 0.7493049502372742
+      },
+      {
+        "id": "https://openalex.org/C2777152325",
+        "name": "Proposition",
+        "score": 0.726411759853363
+      },
+      {
+        "id": "https://openalex.org/C2781426162",
+        "name": "Casual",
+        "score": 0.5076264142990112
+      },
+      {
+        "id": "https://openalex.org/C43236755",
+        "name": "Naturalism",
+        "score": 0.488521933555603
+      },
+      {
+        "id": "https://openalex.org/C15744967",
+        "name": "Psychology",
+        "score": 0.37656939029693604
+      },
+      {
+        "id": "https://openalex.org/C138885662",
+        "name": "Philosophy",
+        "score": 0.2857038974761963
+      },
+      {
+        "id": "https://openalex.org/C192562407",
+        "name": "Materials science",
+        "score": 0.0
+      },
+      {
+        "id": "https://openalex.org/C159985019",
+        "name": "Composite material",
+        "score": 0.0
+      }
+    ],
+    "type": "book",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W2016917647",
+    "title": "A model-theoretic analysis of knowledge",
+    "year": 1991,
+    "doi": "https://doi.org/10.1145/103516.128680",
+    "cited_by_count": 123,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5027117465",
+        "name": "Ronald Fagin",
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210085935",
+            "name": "IBM Research - Almaden",
+            "country": "US"
+          }
+        ]
+      },
+      {
+        "id": "https://openalex.org/A5087025582",
+        "name": "Joseph Yehuda Halpern",
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210085935",
+            "name": "IBM Research - Almaden",
+            "country": "US"
+          }
+        ]
+      },
+      {
+        "id": "https://openalex.org/A5000059818",
+        "name": "Moshe Y. Vardi",
+        "institutions": [
+          {
+            "id": "https://openalex.org/I4210085935",
+            "name": "IBM Research - Almaden",
+            "country": "US"
+          }
+        ]
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C70388272",
+        "name": "IBM",
+        "score": 0.9596991539001465
+      },
+      {
+        "id": "https://openalex.org/C2777532764",
+        "name": "Research center",
+        "score": 0.7804994583129883
+      },
+      {
+        "id": "https://openalex.org/C2778805511",
+        "name": "Citation",
+        "score": 0.5896328091621399
+      },
+      {
+        "id": "https://openalex.org/C161191863",
+        "name": "Library science",
+        "score": 0.5069460868835449
+      },
+      {
+        "id": "https://openalex.org/C2779463800",
+        "name": "Center (category theory)",
+        "score": 0.4861581027507782
+      },
+      {
+        "id": "https://openalex.org/C42475967",
+        "name": "Operations research",
+        "score": 0.471508651971817
+      },
+      {
+        "id": "https://openalex.org/C2989251126",
+        "name": "Information center",
+        "score": 0.42737406492233276
+      },
+      {
+        "id": "https://openalex.org/C77088390",
+        "name": "Database",
+        "score": 0.37106117606163025
+      }
+    ],
+    "type": "article",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W649442099",
+    "title": "Creating More Effective Graphs",
+    "year": 2004,
+    "doi": "https://doi.org/10.1002/9780471698180",
+    "cited_by_count": 99,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5053491441",
+        "name": "Naomi B. Robbins",
+        "institutions": []
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C61122496",
+        "name": "Bar chart",
+        "score": 0.8796254396438599
+      },
+      {
+        "id": "https://openalex.org/C205208641",
+        "name": "Pie chart",
+        "score": 0.7906171679496765
+      },
+      {
+        "id": "https://openalex.org/C167651023",
+        "name": "Plot (graphics)",
+        "score": 0.5178723335266113
+      },
+      {
+        "id": "https://openalex.org/C2777146004",
+        "name": "CLARITY",
+        "score": 0.5036916136741638
+      },
+      {
+        "id": "https://openalex.org/C33923547",
+        "name": "Mathematics",
+        "score": 0.43334347009658813
+      },
+      {
+        "id": "https://openalex.org/C41008148",
+        "name": "Computer science",
+        "score": 0.42473816871643066
+      },
+      {
+        "id": "https://openalex.org/C132525143",
+        "name": "Graph",
+        "score": 0.4219909608364105
+      },
+      {
+        "id": "https://openalex.org/C114614502",
+        "name": "Combinatorics",
+        "score": 0.3886341452598572
+      }
+    ],
+    "type": "book",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W4230122944",
+    "title": "Consciousness, Representation, and Knowledge",
+    "year": 2006,
+    "doi": "https://doi.org/10.7551/mitpress/6155.003.0020",
+    "cited_by_count": 40,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5109140490",
+        "name": "Keith Lehrer",
+        "institutions": []
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C186720457",
+        "name": "Consciousness",
+        "score": 0.7163823843002319
+      },
+      {
+        "id": "https://openalex.org/C2776359362",
+        "name": "Representation (politics)",
+        "score": 0.5294831395149231
+      },
+      {
+        "id": "https://openalex.org/C188147891",
+        "name": "Cognitive science",
+        "score": 0.5038816332817078
+      },
+      {
+        "id": "https://openalex.org/C15744967",
+        "name": "Psychology",
+        "score": 0.42772793769836426
+      },
+      {
+        "id": "https://openalex.org/C111472728",
+        "name": "Epistemology",
+        "score": 0.3125636577606201
+      },
+      {
+        "id": "https://openalex.org/C138885662",
+        "name": "Philosophy",
+        "score": 0.2691088914871216
+      },
+      {
+        "id": "https://openalex.org/C17744445",
+        "name": "Political science",
+        "score": 0.15199583768844604
+      },
+      {
+        "id": "https://openalex.org/C199539241",
+        "name": "Law",
+        "score": 0.03955543041229248
+      }
+    ],
+    "type": "book-chapter",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W3008435917",
+    "title": "Knowledge and Simplicial Complexes",
+    "year": 2022,
+    "doi": "https://doi.org/10.1007/978-3-030-75267-5_1",
+    "cited_by_count": 38,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5046182700",
+        "name": "Hans van Ditmarsch",
+        "institutions": [
+          {
+            "id": "https://openalex.org/I7876267",
+            "name": "Open University of the Netherlands",
+            "country": "NL"
+          }
+        ]
+      },
+      {
+        "id": "https://openalex.org/A5031488505",
+        "name": "Éric Goubault",
+        "institutions": [
+          {
+            "id": "https://openalex.org/I1294671590",
+            "name": "Centre National de la Recherche Scientifique",
+            "country": "FR"
+          },
+          {
+            "id": "https://openalex.org/I142476485",
+            "name": "École Polytechnique",
+            "country": "FR"
+          },
+          {
+            "id": "https://openalex.org/I4210139461",
+            "name": "Laboratoire d'Informatique de l'École Polytechnique",
+            "country": "FR"
+          },
+          {
+            "id": "https://openalex.org/I4210145102",
+            "name": "Institut Polytechnique de Paris",
+            "country": "FR"
+          }
+        ]
+      },
+      {
+        "id": "https://openalex.org/A5040672892",
+        "name": "Jérémy Ledent",
+        "institutions": [
+          {
+            "id": "https://openalex.org/I181647926",
+            "name": "University of Strathclyde",
+            "country": "GB"
+          }
+        ]
+      },
+      {
+        "id": "https://openalex.org/A5005997085",
+        "name": "Sergio Rajsbaum",
+        "institutions": [
+          {
+            "id": "https://openalex.org/I8961855",
+            "name": "Universidad Nacional Autónoma de México",
+            "country": "MX"
+          }
+        ]
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C135315306",
+        "name": "Bisimulation",
+        "score": 0.7201880216598511
+      },
+      {
+        "id": "https://openalex.org/C187929450",
+        "name": "Simplicial complex",
+        "score": 0.7012885212898254
+      },
+      {
+        "id": "https://openalex.org/C41008148",
+        "name": "Computer science",
+        "score": 0.493089884519577
+      },
+      {
+        "id": "https://openalex.org/C64245159",
+        "name": "Simplicial approximation theorem",
+        "score": 0.4856813848018646
+      },
+      {
+        "id": "https://openalex.org/C2780791683",
+        "name": "Action (physics)",
+        "score": 0.46661534905433655
+      },
+      {
+        "id": "https://openalex.org/C80444323",
+        "name": "Theoretical computer science",
+        "score": 0.43381327390670776
+      },
+      {
+        "id": "https://openalex.org/C107247716",
+        "name": "Epistemic modal logic",
+        "score": 0.4332853853702545
+      },
+      {
+        "id": "https://openalex.org/C146867743",
+        "name": "Abstract simplicial complex",
+        "score": 0.418151319026947
+      }
+    ],
+    "type": "book-chapter",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W2100510017",
+    "title": "The role of knowledge in visual shape representation",
+    "year": 1988,
+    "doi": null,
+    "cited_by_count": 15,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5045756484",
+        "name": "Eric Saund",
+        "institutions": []
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C2776359362",
+        "name": "Representation (politics)",
+        "score": 0.5551342368125916
+      },
+      {
+        "id": "https://openalex.org/C188147891",
+        "name": "Cognitive science",
+        "score": 0.3863939344882965
+      },
+      {
+        "id": "https://openalex.org/C154945302",
+        "name": "Artificial intelligence",
+        "score": 0.35857656598091125
+      },
+      {
+        "id": "https://openalex.org/C41008148",
+        "name": "Computer science",
+        "score": 0.34072017669677734
+      },
+      {
+        "id": "https://openalex.org/C23123220",
+        "name": "Information retrieval",
+        "score": 0.33365076780319214
+      },
+      {
+        "id": "https://openalex.org/C15744967",
+        "name": "Psychology",
+        "score": 0.3296477198600769
+      },
+      {
+        "id": "https://openalex.org/C180747234",
+        "name": "Cognitive psychology",
+        "score": 0.32003217935562134
+      },
+      {
+        "id": "https://openalex.org/C17744445",
+        "name": "Political science",
+        "score": 0.15730628371238708
+      }
+    ],
+    "type": "article",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W1528173501",
+    "title": "Knowledge Representation through Graphs",
+    "year": 2015,
+    "doi": "https://doi.org/10.1016/j.procs.2015.08.446",
+    "cited_by_count": 24,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5079189391",
+        "name": "Edy Portmann",
+        "institutions": [
+          {
+            "id": "https://openalex.org/I118564535",
+            "name": "University of Bern",
+            "country": "CH"
+          }
+        ]
+      },
+      {
+        "id": "https://openalex.org/A5114377327",
+        "name": "Patrick Kaltenrieder",
+        "institutions": [
+          {
+            "id": "https://openalex.org/I118564535",
+            "name": "University of Bern",
+            "country": "CH"
+          }
+        ]
+      },
+      {
+        "id": "https://openalex.org/A5003799782",
+        "name": "Witold Pedrycz",
+        "institutions": [
+          {
+            "id": "https://openalex.org/I154425047",
+            "name": "University of Alberta",
+            "country": "CA"
+          },
+          {
+            "id": "https://openalex.org/I185163786",
+            "name": "King Abdulaziz University",
+            "country": "SA"
+          },
+          {
+            "id": "https://openalex.org/I66083562",
+            "name": "Systems Research Institute",
+            "country": "PL"
+          },
+          {
+            "id": "https://openalex.org/I99542240",
+            "name": "Polish Academy of Sciences",
+            "country": "PL"
+          }
+        ]
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C41008148",
+        "name": "Computer science",
+        "score": 0.8759381771087646
+      },
+      {
+        "id": "https://openalex.org/C161301231",
+        "name": "Knowledge representation and reasoning",
+        "score": 0.720927894115448
+      },
+      {
+        "id": "https://openalex.org/C2776359362",
+        "name": "Representation (politics)",
+        "score": 0.7039572596549988
+      },
+      {
+        "id": "https://openalex.org/C2987255567",
+        "name": "Knowledge graph",
+        "score": 0.6163480877876282
+      },
+      {
+        "id": "https://openalex.org/C234837",
+        "name": "Conceptual graph",
+        "score": 0.4311196208000183
+      },
+      {
+        "id": "https://openalex.org/C80444323",
+        "name": "Theoretical computer science",
+        "score": 0.430691659450531
+      },
+      {
+        "id": "https://openalex.org/C154945302",
+        "name": "Artificial intelligence",
+        "score": 0.41120901703834534
+      },
+      {
+        "id": "https://openalex.org/C56739046",
+        "name": "Knowledge management",
+        "score": 0.3494345545768738
+      }
+    ],
+    "type": "conference-paper",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W2770811328",
+    "title": "Kant on cognition and knowledge",
+    "year": 2017,
+    "doi": "https://doi.org/10.1007/s11229-017-1624-4",
+    "cited_by_count": 159,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5024503770",
+        "name": "Marcus Willaschek",
+        "institutions": [
+          {
+            "id": "https://openalex.org/I114090438",
+            "name": "Goethe University Frankfurt",
+            "country": "DE"
+          }
+        ]
+      },
+      {
+        "id": "https://openalex.org/A5036100884",
+        "name": "Eric Watkins",
+        "institutions": [
+          {
+            "id": "https://openalex.org/I36258959",
+            "name": "University of California San Diego",
+            "country": "US"
+          }
+        ]
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C169900460",
+        "name": "Cognition",
+        "score": 0.7528125047683716
+      },
+      {
+        "id": "https://openalex.org/C182744844",
+        "name": "Metaphysics",
+        "score": 0.6417137980461121
+      },
+      {
+        "id": "https://openalex.org/C111472728",
+        "name": "Epistemology",
+        "score": 0.607246994972229
+      },
+      {
+        "id": "https://openalex.org/C123556308",
+        "name": "Philosophy of language",
+        "score": 0.6017695665359497
+      },
+      {
+        "id": "https://openalex.org/C186720457",
+        "name": "Consciousness",
+        "score": 0.5907743573188782
+      },
+      {
+        "id": "https://openalex.org/C110099512",
+        "name": "Philosophy of science",
+        "score": 0.5690714716911316
+      },
+      {
+        "id": "https://openalex.org/C2776359362",
+        "name": "Representation (politics)",
+        "score": 0.519168496131897
+      },
+      {
+        "id": "https://openalex.org/C2781238097",
+        "name": "Object (grammar)",
+        "score": 0.5183392763137817
+      }
+    ],
+    "type": "article",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W128113180",
+    "title": "Knowledge, Power, and the Struggle for Representation",
+    "year": 1994,
+    "doi": "https://doi.org/10.2307/378214",
+    "cited_by_count": 30,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5039243804",
+        "name": "Gregory S. Jay",
+        "institutions": []
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C163258240",
+        "name": "Power (physics)",
+        "score": 0.5773282647132874
+      },
+      {
+        "id": "https://openalex.org/C2776359362",
+        "name": "Representation (politics)",
+        "score": 0.5349593758583069
+      },
+      {
+        "id": "https://openalex.org/C144024400",
+        "name": "Sociology",
+        "score": 0.35677072405815125
+      },
+      {
+        "id": "https://openalex.org/C15744967",
+        "name": "Psychology",
+        "score": 0.3215026259422302
+      },
+      {
+        "id": "https://openalex.org/C17744445",
+        "name": "Political science",
+        "score": 0.26483601331710815
+      },
+      {
+        "id": "https://openalex.org/C121332964",
+        "name": "Physics",
+        "score": 0.07419359683990479
+      },
+      {
+        "id": "https://openalex.org/C94625758",
+        "name": "Politics",
+        "score": 0.0714389979839325
+      },
+      {
+        "id": "https://openalex.org/C199539241",
+        "name": "Law",
+        "score": 0.0
+      }
+    ],
+    "type": "article",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W4235447886",
+    "title": "Knowledge in Context: Representations, Community and Culture",
+    "year": 2019,
+    "doi": "https://doi.org/10.4324/9781315173368",
+    "cited_by_count": 112,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5028343419",
+        "name": "Sandra Jovchelovitch",
+        "institutions": []
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C2779343474",
+        "name": "Context (archaeology)",
+        "score": 0.5298903584480286
+      },
+      {
+        "id": "https://openalex.org/C41008148",
+        "name": "Computer science",
+        "score": 0.40638843178749084
+      },
+      {
+        "id": "https://openalex.org/C56739046",
+        "name": "Knowledge management",
+        "score": 0.32138490676879883
+      },
+      {
+        "id": "https://openalex.org/C205649164",
+        "name": "Geography",
+        "score": 0.22568681836128235
+      },
+      {
+        "id": "https://openalex.org/C166957645",
+        "name": "Archaeology",
+        "score": 0.07594284415245056
+      }
+    ],
+    "type": "book",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W2038467723",
+    "title": "Representation and knowledge in the prehistoric rock art of Africa",
+    "year": 1984,
+    "doi": "https://doi.org/10.1007/bf01117224",
+    "cited_by_count": 37,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5010698632",
+        "name": "Whitney M. Davis",
+        "institutions": []
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C204852536",
+        "name": "Prehistory",
+        "score": 0.9175062775611877
+      },
+      {
+        "id": "https://openalex.org/C2776381685",
+        "name": "Rock art",
+        "score": 0.8735719919204712
+      },
+      {
+        "id": "https://openalex.org/C2776359362",
+        "name": "Representation (politics)",
+        "score": 0.6551214456558228
+      },
+      {
+        "id": "https://openalex.org/C166957645",
+        "name": "Archaeology",
+        "score": 0.6181827187538147
+      },
+      {
+        "id": "https://openalex.org/C26760741",
+        "name": "Perception",
+        "score": 0.5291674137115479
+      },
+      {
+        "id": "https://openalex.org/C2780876879",
+        "name": "Meaning (existential)",
+        "score": 0.4941845238208771
+      },
+      {
+        "id": "https://openalex.org/C33566652",
+        "name": "Theme (computing)",
+        "score": 0.4925437867641449
+      },
+      {
+        "id": "https://openalex.org/C2776608160",
+        "name": "Natural (archaeology)",
+        "score": 0.45309382677078247
+      }
+    ],
+    "type": "article",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W1545128423",
+    "title": "Knowledge in Context: Representations, Community and Culture",
+    "year": 2019,
+    "doi": null,
+    "cited_by_count": 84,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5028343419",
+        "name": "Sandra Jovchelovitch",
+        "institutions": [
+          {
+            "id": "https://openalex.org/I909854389",
+            "name": "London School of Economics and Political Science",
+            "country": "GB"
+          }
+        ]
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C2779343474",
+        "name": "Context (archaeology)",
+        "score": 0.5843080282211304
+      },
+      {
+        "id": "https://openalex.org/C2776035688",
+        "name": "Affect (linguistics)",
+        "score": 0.5577154159545898
+      },
+      {
+        "id": "https://openalex.org/C2781316041",
+        "name": "Diversity (politics)",
+        "score": 0.5252729654312134
+      },
+      {
+        "id": "https://openalex.org/C144024400",
+        "name": "Sociology",
+        "score": 0.5212169885635376
+      },
+      {
+        "id": "https://openalex.org/C2779018934",
+        "name": "Everyday life",
+        "score": 0.4465317130088806
+      },
+      {
+        "id": "https://openalex.org/C56739046",
+        "name": "Knowledge management",
+        "score": 0.39461439847946167
+      },
+      {
+        "id": "https://openalex.org/C111472728",
+        "name": "Epistemology",
+        "score": 0.375662624835968
+      },
+      {
+        "id": "https://openalex.org/C15744967",
+        "name": "Psychology",
+        "score": 0.33162835240364075
+      }
+    ],
+    "type": "book",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W2115698360",
+    "title": "The Metaphysics of Knowledge",
+    "year": 2007,
+    "doi": "https://doi.org/10.1093/acprof:oso/9780199206728.001.0001",
+    "cited_by_count": 83,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5058540869",
+        "name": "Keith Hossack",
+        "institutions": [
+          {
+            "id": "https://openalex.org/I39422238",
+            "name": "University of Illinois Chicago",
+            "country": "US"
+          }
+        ]
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C182744844",
+        "name": "Metaphysics",
+        "score": 0.8880230188369751
+      },
+      {
+        "id": "https://openalex.org/C111472728",
+        "name": "Epistemology",
+        "score": 0.6447505950927734
+      },
+      {
+        "id": "https://openalex.org/C186720457",
+        "name": "Consciousness",
+        "score": 0.640836238861084
+      },
+      {
+        "id": "https://openalex.org/C138885662",
+        "name": "Philosophy",
+        "score": 0.5584776997566223
+      },
+      {
+        "id": "https://openalex.org/C2777382242",
+        "name": "Index (typography)",
+        "score": 0.5316627025604248
+      },
+      {
+        "id": "https://openalex.org/C15744967",
+        "name": "Psychology",
+        "score": 0.4161328673362732
+      },
+      {
+        "id": "https://openalex.org/C41895202",
+        "name": "Linguistics",
+        "score": 0.390055775642395
+      },
+      {
+        "id": "https://openalex.org/C188147891",
+        "name": "Cognitive science",
+        "score": 0.3740522265434265
+      }
+    ],
+    "type": "book",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W608256280",
+    "title": "Knowledge and representation",
+    "year": 2011,
+    "doi": null,
+    "cited_by_count": 7,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5017789510",
+        "name": "Albert Newen",
+        "institutions": []
+      },
+      {
+        "id": "https://openalex.org/A5060537040",
+        "name": "Andreas Bartels",
+        "institutions": []
+      },
+      {
+        "id": "https://openalex.org/A5008194002",
+        "name": "Eva-Maria Jung",
+        "institutions": []
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C2776359362",
+        "name": "Representation (politics)",
+        "score": 0.7267751097679138
+      },
+      {
+        "id": "https://openalex.org/C12713177",
+        "name": "Perspective (graphical)",
+        "score": 0.7008368372917175
+      },
+      {
+        "id": "https://openalex.org/C111472728",
+        "name": "Epistemology",
+        "score": 0.5150208473205566
+      },
+      {
+        "id": "https://openalex.org/C41008148",
+        "name": "Computer science",
+        "score": 0.48489004373550415
+      },
+      {
+        "id": "https://openalex.org/C188147891",
+        "name": "Cognitive science",
+        "score": 0.4677847623825073
+      },
+      {
+        "id": "https://openalex.org/C2522767166",
+        "name": "Data science",
+        "score": 0.439886212348938
+      },
+      {
+        "id": "https://openalex.org/C539667460",
+        "name": "Management science",
+        "score": 0.3467384874820709
+      },
+      {
+        "id": "https://openalex.org/C15744967",
+        "name": "Psychology",
+        "score": 0.2903699576854706
+      }
+    ],
+    "type": "book",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W3016813141",
+    "title": "1. Introduction : The relationships between graphs, charts, maps and meanings, feelings, engagements",
+    "year": 2020,
+    "doi": "https://doi.org/10.1515/9789048543137-005",
+    "cited_by_count": 28,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5021357562",
+        "name": "Helen M. Kennedy",
+        "institutions": []
+      },
+      {
+        "id": "https://openalex.org/A5012986483",
+        "name": "Martin Engebretsen",
+        "institutions": []
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C122980154",
+        "name": "Feeling",
+        "score": 0.6625658273696899
+      },
+      {
+        "id": "https://openalex.org/C144024400",
+        "name": "Sociology",
+        "score": 0.36453431844711304
+      },
+      {
+        "id": "https://openalex.org/C41008148",
+        "name": "Computer science",
+        "score": 0.3229483366012573
+      },
+      {
+        "id": "https://openalex.org/C15744967",
+        "name": "Psychology",
+        "score": 0.2950989902019501
+      },
+      {
+        "id": "https://openalex.org/C77805123",
+        "name": "Social psychology",
+        "score": 0.2339392602443695
+      }
+    ],
+    "type": "book-chapter",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W4249201205",
+    "title": "Knowledge as representation",
+    "year": 2007,
+    "doi": "https://doi.org/10.1163/9789087903480_025",
+    "cited_by_count": 5,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5051089760",
+        "name": "Marie Larochelle",
+        "institutions": []
+      },
+      {
+        "id": "https://openalex.org/A5111501177",
+        "name": "Edith Ackermann",
+        "institutions": []
+      },
+      {
+        "id": "https://openalex.org/A5052515702",
+        "name": "Gérard M. Fourez",
+        "institutions": []
+      },
+      {
+        "id": "https://openalex.org/A5066358779",
+        "name": "Jacques Désautels",
+        "institutions": []
+      },
+      {
+        "id": "https://openalex.org/A5091121615",
+        "name": "Leslie P. Steffe",
+        "institutions": []
+      },
+      {
+        "id": "https://openalex.org/A5060125902",
+        "name": "Kenneth G. Tobin",
+        "institutions": []
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C2776359362",
+        "name": "Representation (politics)",
+        "score": 0.4513135254383087
+      },
+      {
+        "id": "https://openalex.org/C41008148",
+        "name": "Computer science",
+        "score": 0.41665130853652954
+      },
+      {
+        "id": "https://openalex.org/C17744445",
+        "name": "Political science",
+        "score": 0.20161956548690796
+      },
+      {
+        "id": "https://openalex.org/C199539241",
+        "name": "Law",
+        "score": 0.03430745005607605
+      },
+      {
+        "id": "https://openalex.org/C94625758",
+        "name": "Politics",
+        "score": 0.0
+      }
+    ],
+    "type": "book-chapter",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W4288060320",
+    "title": "Metadata as Knowledge",
+    "year": 2022,
+    "doi": "https://doi.org/10.18357/kula.244",
+    "cited_by_count": 8,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5018214934",
+        "name": "Stacy Allison‐Cassin",
+        "institutions": [
+          {
+            "id": "https://openalex.org/I129902397",
+            "name": "Dalhousie University",
+            "country": "CA"
+          }
+        ]
+      },
+      {
+        "id": "https://openalex.org/A5031417103",
+        "name": "Dean Seeman",
+        "institutions": [
+          {
+            "id": "https://openalex.org/I212119943",
+            "name": "University of Victoria",
+            "country": "CA"
+          }
+        ]
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C93518851",
+        "name": "Metadata",
+        "score": 0.9405097365379333
+      },
+      {
+        "id": "https://openalex.org/C41008148",
+        "name": "Computer science",
+        "score": 0.6946043968200684
+      },
+      {
+        "id": "https://openalex.org/C136764020",
+        "name": "World Wide Web",
+        "score": 0.6262052059173584
+      },
+      {
+        "id": "https://openalex.org/C136976847",
+        "name": "Meta Data Services",
+        "score": 0.5531324148178101
+      },
+      {
+        "id": "https://openalex.org/C153048206",
+        "name": "Metadata repository",
+        "score": 0.5442954897880554
+      },
+      {
+        "id": "https://openalex.org/C65610166",
+        "name": "Database catalog",
+        "score": 0.4986000061035156
+      },
+      {
+        "id": "https://openalex.org/C193150823",
+        "name": "Geospatial metadata",
+        "score": 0.47608888149261475
+      },
+      {
+        "id": "https://openalex.org/C23123220",
+        "name": "Information retrieval",
+        "score": 0.4448961317539215
+      }
+    ],
+    "type": "article",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W2243180684",
+    "title": "The Roles of Knowledge and Representation in Problem Solving",
+    "year": 1993,
+    "doi": "https://doi.org/10.1007/978-3-642-77927-5_2",
+    "cited_by_count": 20,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5064960456",
+        "name": "Reid G. Simmons",
+        "institutions": [
+          {
+            "id": "https://openalex.org/I63966007",
+            "name": "Massachusetts Institute of Technology",
+            "country": "US"
+          },
+          {
+            "id": "https://openalex.org/I74973139",
+            "name": "Carnegie Mellon University",
+            "country": "US"
+          }
+        ]
+      },
+      {
+        "id": "https://openalex.org/A5112777557",
+        "name": "Randall Davis",
+        "institutions": [
+          {
+            "id": "https://openalex.org/I63966007",
+            "name": "Massachusetts Institute of Technology",
+            "country": "US"
+          },
+          {
+            "id": "https://openalex.org/I74973139",
+            "name": "Carnegie Mellon University",
+            "country": "US"
+          }
+        ]
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C124304363",
+        "name": "Abstraction",
+        "score": 0.6998685598373413
+      },
+      {
+        "id": "https://openalex.org/C161301231",
+        "name": "Knowledge representation and reasoning",
+        "score": 0.6869191527366638
+      },
+      {
+        "id": "https://openalex.org/C2776359362",
+        "name": "Representation (politics)",
+        "score": 0.6677513718605042
+      },
+      {
+        "id": "https://openalex.org/C41008148",
+        "name": "Computer science",
+        "score": 0.6628425121307373
+      },
+      {
+        "id": "https://openalex.org/C14156362",
+        "name": "Descriptive knowledge",
+        "score": 0.4513704478740692
+      },
+      {
+        "id": "https://openalex.org/C124469403",
+        "name": "Procedural knowledge",
+        "score": 0.4478154182434082
+      },
+      {
+        "id": "https://openalex.org/C207685749",
+        "name": "Domain knowledge",
+        "score": 0.42761003971099854
+      },
+      {
+        "id": "https://openalex.org/C186528591",
+        "name": "Body of knowledge",
+        "score": 0.42733603715896606
+      }
+    ],
+    "type": "book-chapter",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W561484692",
+    "title": "Knowledge and Representation",
+    "year": 2026,
+    "doi": "https://doi.org/10.4324/9781042011896",
+    "cited_by_count": 3,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5045638023",
+        "name": "Béatrice de Gelder",
+        "institutions": []
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C2776359362",
+        "name": "Representation (politics)",
+        "score": 0.5044392347335815
+      },
+      {
+        "id": "https://openalex.org/C41008148",
+        "name": "Computer science",
+        "score": 0.4248390793800354
+      },
+      {
+        "id": "https://openalex.org/C17744445",
+        "name": "Political science",
+        "score": 0.17436456680297852
+      },
+      {
+        "id": "https://openalex.org/C94625758",
+        "name": "Politics",
+        "score": 0.0
+      },
+      {
+        "id": "https://openalex.org/C199539241",
+        "name": "Law",
+        "score": 0.0
+      }
+    ],
+    "type": "book",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W4247793431",
+    "title": "Introduction: The relationships between graphs, charts, maps and meanings, feelings, engagements",
+    "year": 2020,
+    "doi": "https://doi.org/10.2307/j.ctvzgb8c7.7",
+    "cited_by_count": 27,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5066322530",
+        "name": "Helen Kennedy",
+        "institutions": []
+      },
+      {
+        "id": "https://openalex.org/A5012986483",
+        "name": "Martin Engebretsen",
+        "institutions": []
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C41008148",
+        "name": "Computer science",
+        "score": 0.27677851915359497
+      }
+    ],
+    "type": "book-chapter",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W3034335706",
+    "title": "Why Post Qualitative Inquiry?",
+    "year": 2020,
+    "doi": "https://doi.org/10.1177/1077800420931142",
+    "cited_by_count": 375,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5090871596",
+        "name": "Elizabeth Adams St. Pierre",
+        "institutions": [
+          {
+            "id": "https://openalex.org/I165733156",
+            "name": "University of Georgia",
+            "country": "US"
+          }
+        ]
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C111472728",
+        "name": "Epistemology",
+        "score": 0.7471537590026855
+      },
+      {
+        "id": "https://openalex.org/C144024400",
+        "name": "Sociology",
+        "score": 0.6270154118537903
+      },
+      {
+        "id": "https://openalex.org/C201717286",
+        "name": "Rationality",
+        "score": 0.6258975267410278
+      },
+      {
+        "id": "https://openalex.org/C153606108",
+        "name": "Humanism",
+        "score": 0.5529904961585999
+      },
+      {
+        "id": "https://openalex.org/C25810664",
+        "name": "Ontology",
+        "score": 0.5116708278656006
+      },
+      {
+        "id": "https://openalex.org/C190248442",
+        "name": "Qualitative research",
+        "score": 0.5114232897758484
+      },
+      {
+        "id": "https://openalex.org/C2779641024",
+        "name": "Immanence",
+        "score": 0.4727890193462372
+      },
+      {
+        "id": "https://openalex.org/C2776359362",
+        "name": "Representation (politics)",
+        "score": 0.4445122480392456
+      }
+    ],
+    "type": "article",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W3159817652",
+    "title": "Truth and Knowledge",
+    "year": 2021,
+    "doi": "https://doi.org/10.48550/arxiv.2104.13573",
+    "cited_by_count": 0,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5011893757",
+        "name": "Karl Schlechta",
+        "institutions": []
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C177148314",
+        "name": "Generalization",
+        "score": 0.7606860399246216
+      },
+      {
+        "id": "https://openalex.org/C25343380",
+        "name": "Relation (database)",
+        "score": 0.5884369611740112
+      },
+      {
+        "id": "https://openalex.org/C184337299",
+        "name": "Semantics (computer science)",
+        "score": 0.5405579805374146
+      },
+      {
+        "id": "https://openalex.org/C179518139",
+        "name": "Coding (social sciences)",
+        "score": 0.485450804233551
+      },
+      {
+        "id": "https://openalex.org/C43214815",
+        "name": "Reliability (semiconductor)",
+        "score": 0.4803846478462219
+      },
+      {
+        "id": "https://openalex.org/C111472728",
+        "name": "Epistemology",
+        "score": 0.4668738543987274
+      },
+      {
+        "id": "https://openalex.org/C39095165",
+        "name": "Semantic theory of truth",
+        "score": 0.45058155059814453
+      },
+      {
+        "id": "https://openalex.org/C41008148",
+        "name": "Computer science",
+        "score": 0.4246174693107605
+      }
+    ],
+    "type": "preprint",
+    "language": "en"
+  },
+  {
+    "id": "https://openalex.org/W2805798803",
+    "title": "Reflections on Knowledge, Communication and Knowledge Organization",
+    "year": 2015,
+    "doi": "https://doi.org/10.5771/0943-7444-2015-6-456",
+    "cited_by_count": 11,
+    "authors": [
+      {
+        "id": "https://openalex.org/A5073792194",
+        "name": "Alan Gilchrist",
+        "institutions": []
+      }
+    ],
+    "concepts": [
+      {
+        "id": "https://openalex.org/C2779810430",
+        "name": "Knowledge organization",
+        "score": 0.7931076884269714
+      },
+      {
+        "id": "https://openalex.org/C56739046",
+        "name": "Knowledge management",
+        "score": 0.720441997051239
+      },
+      {
+        "id": "https://openalex.org/C169735623",
+        "name": "Organizational learning",
+        "score": 0.47620877623558044
+      },
+      {
+        "id": "https://openalex.org/C41008148",
+        "name": "Computer science",
+        "score": 0.41117367148399353
+      }
+    ],
+    "type": "article",
+    "language": "en"
+  }
+]
